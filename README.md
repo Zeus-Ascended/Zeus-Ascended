@@ -13,19 +13,22 @@
 
 ---
 
-<p align="center">🦋</p>
+<img align="right" src="butterfly.svg" alt="Blue butterfly" width="180" />
+
+<div align="center">
 
 ### About me
 
-**Hello there! I'm Zeus, a developer from India who loves solving problems and trying new tech. Right now I'm building small, fun projects with Python, JavaScript, and dashboard design.**
+Hello There! I'm Zeus, a passionate developer from India. I enjoy learning new technologies and problem solving. Now I'm working on some little and fun projects to put in practice my knowledge about Python, JavaScript and dashboard design.
 
-**Developer from India**
+Passionate developer from India<br/>
+Currently building automation tools and clean web dashboards<br/>
+Learning new technologies every day<br/>
+Fun fact: I love turning ideas into working products
 
-**Building automation tools and clean dashboards**
+</div>
 
-**Learning something new every day**
-
-**Fun fact: I love turning ideas into real products**
+<br clear="right"/>
 
 ---
 
