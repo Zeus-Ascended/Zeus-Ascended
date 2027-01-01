@@ -25,11 +25,11 @@
 <p align="center">· ✦ · &nbsp; · ✦ · &nbsp; · ✦ ·</p>
 
 **✦ &nbsp;ORIGIN** &nbsp;—&nbsp; India, building under the stars<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;**✦ &nbsp;CRAFT** &nbsp;—&nbsp; Python · JavaScript · Dashboard design<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**✦ &nbsp;AI** &nbsp;—&nbsp; I know how to use AI to plan, code, debug and create faster<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**✦ &nbsp;NOW** &nbsp;—&nbsp; Automation tools and clean web dashboards<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;**✦ &nbsp;DUAL NATURE** &nbsp;—&nbsp; Editor or developer? Yes, both by design<br/>
-&nbsp;&nbsp;&nbsp;&nbsp;**✦ &nbsp;RITUAL** &nbsp;—&nbsp; Learning new technologies with every rising sun
+**✦ &nbsp;CRAFT** &nbsp;—&nbsp; Python · JavaScript · Dashboard design<br/>
+**✦ &nbsp;AI** &nbsp;—&nbsp; I know how to use AI to plan, code, debug and create faster<br/>
+**✦ &nbsp;NOW** &nbsp;—&nbsp; Automation tools and clean web dashboards<br/>
+**✦ &nbsp;DUAL NATURE** &nbsp;—&nbsp; Editor or developer? Yes, both by design<br/>
+**✦ &nbsp;RITUAL** &nbsp;—&nbsp; Learning new technologies with every rising sun
 
 <p align="center"><i>“ I do not just dream it — I build it. ”</i></p>
 
