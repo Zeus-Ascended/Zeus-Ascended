@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner-dark-glow.svg" alt="zeus - editor or developer? yes." width="100%" />
+  <img src="banner-dark-glow.svg" alt="zeus - creator or developer? yes." width="100%" />
 </p>
 
 <p align="center">
@@ -28,7 +28,7 @@
 **✦ &nbsp;CRAFT** &nbsp;—&nbsp; Python · JavaScript · Dashboard design<br/>
 **✦ &nbsp;AI** &nbsp;—&nbsp; I know how to use AI to plan, code, debug and create faster<br/>
 **✦ &nbsp;NOW** &nbsp;—&nbsp; Automation tools and clean web dashboards<br/>
-**✦ &nbsp;DUAL NATURE** &nbsp;—&nbsp; Editor or developer? Yes, both by design<br/>
+**✦ &nbsp;DUAL NATURE** &nbsp;—&nbsp; Creator or developer? Yes, both by design<br/>
 **✦ &nbsp;RITUAL** &nbsp;—&nbsp; Learning new technologies with every rising sun
 
 <p align="center"><i>“ I do not just dream it — I build it. ”</i></p>
