@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+<defs>
+<radialGradient id="glow" cx="50%" cy="48%" r="52%">
+<stop offset="0%" stop-color="#dbeafe" stop-opacity=".65"/>
+<stop offset="45%" stop-color="#93c5fd" stop-opacity=".25"/>
+<stop offset="100%" stop-color="#93c5fd" stop-opacity="0"/>
+</radialGradient>
+<linearGradient id="bolt" x1="0%" y1="0%" x2="100%" y2="100%">
+<stop offset="0%" stop-color="#ffffff"/>
+<stop offset="45%" stop-color="#dbeafe"/>
+<stop offset="78%" stop-color="#93c5fd"/>
+<stop offset="100%" stop-color="#3b82f6"/>
+</linearGradient>
+<filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+<feGaussianBlur stdDeviation="7" result="b"/>
+<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+</filter>
+</defs>
+<circle cx="150" cy="150" r="142" fill="url(#glow)"/>
+<g fill="#e8f2ff">
+<circle cx="52" cy="78" r="3"/><circle cx="248" cy="66" r="2.5"/><circle cx="262" cy="150" r="3"/>
+<circle cx="42" cy="188" r="2.5"/><circle cx="88" cy="252" r="3"/><circle cx="222" cy="244" r="2.5"/>
+<circle cx="196" cy="42" r="2"/><circle cx="104" cy="48" r="2"/>
+</g>
+<g filter="url(#soft)">
+<!-- lightning bolt -->
+<path d="M176 18 L78 168 L138 168 L112 282 L228 118 L162 118 Z" fill="url(#bolt)" stroke="#ffffff" stroke-width="3" stroke-linejoin="round"/>
+<!-- Z across the bolt -->
+<text x="150" y="178" text-anchor="middle" font-family="Georgia,serif" font-size="74" font-weight="bold" fill="#0b1220" opacity=".88">Z</text>
+</g>
+<!-- crosses matching the profile name -->
+<g fill="#ffffff" filter="url(#soft)">
+<path d="M48 108 h7 v14 h14 v7 h-14 v26 h-7 v-26 h-14 v-7 h14 Z"/>
+<path d="M245 108 h7 v14 h14 v7 h-14 v26 h-7 v-26 h-14 v-7 h14 Z"/>
+</g>
+<!-- sparkles -->
+<g fill="#ffffff">
+<path d="M84 58 L88 72 L102 76 L88 80 L84 94 L80 80 L66 76 L80 72 Z"/>
+<path d="M224 196 L227 207 L238 210 L227 213 L224 224 L221 213 L210 210 L221 207 Z"/>
+</g>
+</svg>
