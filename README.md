@@ -13,22 +13,24 @@
 
 ---
 
-<img align="right" src="zeus-bolt.svg" alt="Zeus lightning bolt" width="180" />
+<img align="right" src="zeus-bolt.svg" alt="Zeus lightning bolt" width="170" />
 
-<div align="center">
+### ✦ About me — the Zeus constellation
 
-### About me
+> **Beneath a silver sky, I am Zeus.**
+> A passionate developer from India, turning quiet ideas into living, working products — one constellation at a time.
 
-**Beneath a silver sky, I am Zeus — a passionate developer from India, turning quiet ideas into living, working products. I wander through new technologies, solve problems like constellations waiting to be connected, and craft little worlds with Python, JavaScript and dashboard design. I know how to use AI with intention — to plan, code, debug and create faster, cleaner, brighter.**
+**I wander through new technologies, solve problems like stars waiting to be connected, and craft little worlds with Python, JavaScript and dashboard design. I know how to use AI with intention — to plan, code, debug and create faster, cleaner, brighter.**
 
-**Passionate developer from India, building under the stars**<br/>
-**I know how to use AI to plan, code, debug and create faster**<br/>
-**Currently crafting automation tools and clean web dashboards**<br/>
-**Editor or developer? Yes — both, by design**<br/>
-**Learning new technologies with every rising sun**<br/>
-**Fun fact: I do not just dream it, I build it**
-
-</div>
+| ✦ Orbit | ✦ Written in the stars |
+| :--- | :--- |
+| **Origin** | India — building under the stars |
+| **Craft** | Python · JavaScript · Dashboard design |
+| **AI** | I know how to use AI to plan, code, debug and create faster |
+| **Current constellation** | Automation tools and clean web dashboards |
+| **Dual nature** | Editor or developer? Yes — both, by design |
+| **Ritual** | Learning new technologies with every rising sun |
+| **Philosophy** | I do not just dream it, I build it |
 
 <br clear="right"/>
 
