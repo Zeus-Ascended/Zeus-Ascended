@@ -13,7 +13,7 @@
 
 ---
 
-<img align="right" src="butterfly.svg" alt="Blue butterfly" width="180" />
+<img align="right" src="zeus-bolt.svg" alt="Zeus lightning bolt" width="180" />
 
 <div align="center">
 
