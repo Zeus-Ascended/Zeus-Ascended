@@ -37,6 +37,12 @@
 
 ---
 
+### ✦ Projects — written in the stars
+
+**✦ &nbsp;[DiscordPresenceTool - Primordials](https://github.com/Zeus-Ascended/DiscordPresenceTool-Primordials)** &nbsp;—&nbsp; A Discord Rich Presence tool for Windows, crafted in C# with a custom elapsed-time box and a live preview. Developed by Zeus and Reg. *(private)*
+
+---
+
 ### Technologies
 
 <p align="center">
