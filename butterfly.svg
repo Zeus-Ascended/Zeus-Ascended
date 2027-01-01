@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 300 300" width="300" height="300">
+  <defs>
+    <radialGradient id="glow" cx="50%" cy="50%" r="50%">
+      <stop offset="0%" stop-color="#7dd3fc" stop-opacity="0.55"/>
+      <stop offset="55%" stop-color="#38bdf8" stop-opacity="0.18"/>
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="wingL" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="45%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <linearGradient id="wingR" x1="100%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#e0f2fe"/>
+      <stop offset="45%" stop-color="#7dd3fc"/>
+      <stop offset="100%" stop-color="#2563eb"/>
+    </linearGradient>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="6" result="b"/>
+      <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+  </defs>
+  <circle cx="150" cy="150" r="140" fill="url(#glow)"/>
+  <g filter="url(#soft)" opacity="0.96">
+    <!-- upper wings -->
+    <path d="M148 138 C110 70, 55 35, 28 62 C4 86, 38 142, 92 150 C118 154, 140 150, 148 138 Z" fill="url(#wingL)"/>
+    <path d="M152 138 C190 70, 245 35, 272 62 C296 86, 262 142, 208 150 C182 154, 160 150, 152 138 Z" fill="url(#wingR)"/>
+    <!-- lower wings -->
+    <path d="M146 158 C105 150, 52 165, 55 205 C58 242, 118 238, 140 195 C148 180, 150 166, 146 158 Z" fill="url(#wingL)" opacity="0.9"/>
+    <path d="M154 158 C195 150, 248 165, 245 205 C242 242, 182 238, 160 195 C152 180, 150 166, 154 158 Z" fill="url(#wingR)" opacity="0.9"/>
+    <!-- wing highlights -->
+    <ellipse cx="82" cy="102" rx="34" ry="18" fill="#ffffff" opacity="0.35" transform="rotate(-28 82 102)"/>
+    <ellipse cx="218" cy="102" rx="34" ry="18" fill="#ffffff" opacity="0.35" transform="rotate(28 218 102)"/>
+    <ellipse cx="98" cy="198" rx="24" ry="13" fill="#dbeafe" opacity="0.4" transform="rotate(24 98 198)"/>
+    <ellipse cx="202" cy="198" rx="24" ry="13" fill="#dbeafe" opacity="0.4" transform="rotate(-24 202 198)"/>
+    <!-- body -->
+    <ellipse cx="150" cy="160" rx="9" ry="52" fill="#1e3a8a"/>
+    <circle cx="150" cy="104" r="11" fill="#172554"/>
+    <!-- antennae -->
+    <path d="M146 96 C128 72, 108 60, 92 58" fill="none" stroke="#93c5fd" stroke-width="4" stroke-linecap="round"/>
+    <path d="M154 96 C172 72, 192 60, 208 58" fill="none" stroke="#93c5fd" stroke-width="4" stroke-linecap="round"/>
+    <circle cx="90" cy="58" r="6" fill="#bae6fd"/>
+    <circle cx="210" cy="58" r="6" fill="#bae6fd"/>
+    <!-- sparkles -->
+    <circle cx="52" cy="150" r="3" fill="#e0f2fe"/>
+    <circle cx="248" cy="150" r="3" fill="#e0f2fe"/>
+    <circle cx="118" cy="248" r="3" fill="#bae6fd"/>
+    <circle cx="186" cy="248" r="3" fill="#bae6fd"/>
+  </g>
+</svg>
