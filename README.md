@@ -19,12 +19,14 @@
 
 ### About me
 
-**Hello There! I'm Zeus, a passionate developer from India. I enjoy learning new technologies and problem solving. Now I'm working on some little and fun projects to put in practice my knowledge about Python, JavaScript and dashboard design.**
+**♱ Hello There! I'm Zeus ⚡ — a passionate developer from India who loves turning ideas into real, working products. I enjoy learning new technologies, solving problems, and building little fun projects with Python, JavaScript and dashboard design. I also know how to use AI the right way — to plan, code, debug and ship faster and cleaner.**
 
-**Passionate developer from India**<br/>
-**Currently building automation tools and clean web dashboards**<br/>
-**Learning new technologies every day**<br/>
-**Fun fact: I love turning ideas into working products**
+**⚡ Passionate developer from India**<br/>
+**🤖 I know how to use AI tools to build, debug and create faster**<br/>
+**🛠️ Currently building automation tools and clean web dashboards**<br/>
+**🎨 Editor or developer? Yes — I do both**<br/>
+**📚 Learning new technologies every day**<br/>
+**✨ Fun fact: I don't just dream it, I build it**
 
 </div>
 
